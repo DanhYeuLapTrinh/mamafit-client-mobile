@@ -24,7 +24,6 @@
   - **Ready-to-Buy**: Purchase existing maternity dresses
 - **Dress Customization**: Select fabrics, patterns, colors, and styling options
 - **Add-on Services**: Embroidery, rhinestones, lace, beads, pattern printing, personal tags
-- **Size Recommendations**: AI-powered size suggestions based on body measurements
 - **Order Tracking**: Real-time order status updates with milestone tracking
 
 ### 📅 Appointment Booking System
@@ -353,7 +352,6 @@ npx eas update --branch production
 
 - **Expo DevTools**: Built-in debugging interface
 - **React Native Debugger**: Advanced debugging capabilities
-- **Flipper**: Mobile app debugging platform
 - **Firebase Console**: Backend service monitoring
 
 ## 📄 License
